@@ -1,0 +1,14 @@
+sim_build/
+__pycache__/
+*.vvp
+*.out
+*.vcd
+*.fsdb
+*.log
+results.xml
+mnist_data/
+MNIST/
+.vscode/
+.idea/
+*.swp
+.DS_Store
